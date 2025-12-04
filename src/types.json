@@ -1,0 +1,56 @@
+[
+  {
+    "type_id": 1,
+    "type_name": "Type 1 – The Reformer",
+    "tagline": "Integrity · Improvement",
+    "description": "Principled, improvement-oriented, self-controlled. Growth: patience, acceptance, inner kindness."
+  },
+  {
+    "type_id": 2,
+    "type_name": "Type 2 – The Helper",
+    "tagline": "Connection · Care",
+    "description": "Empathic, supportive, relationship-driven. Growth: boundaries, self-care, asking directly."
+  },
+  {
+    "type_id": 3,
+    "type_name": "Type 3 – The Achiever",
+    "tagline": "Success · Image",
+    "description": "Adaptable, driven, image-aware. Growth: authenticity, rest, worth beyond achievement."
+  },
+  {
+    "type_id": 4,
+    "type_name": "Type 4 – The Individualist",
+    "tagline": "Depth · Identity",
+    "description": "Sensitive, expressive, meaning-seeking. Growth: steadiness, self-acceptance, balanced perspective."
+  },
+  {
+    "type_id": 5,
+    "type_name": "Type 5 – The Investigator",
+    "tagline": "Knowledge · Boundaries",
+    "description": "Observant, private, knowledge-based. Growth: engagement, generosity, trust in sufficiency."
+  },
+  {
+    "type_id": 6,
+    "type_name": "Type 6 – The Loyalist",
+    "tagline": "Security · Loyalty",
+    "description": "Loyal, vigilant, responsible. Growth: self-trust, courage, relaxing hyper-vigilance."
+  },
+  {
+    "type_id": 7,
+    "type_name": "Type 7 – The Enthusiast",
+    "tagline": "Freedom · Options",
+    "description": "Optimistic, future-focused, variety-seeking. Growth: presence, follow-through, feeling fully."
+  },
+  {
+    "type_id": 8,
+    "type_name": "Type 8 – The Challenger",
+    "tagline": "Power · Protection",
+    "description": "Decisive, protective, strong-willed. Growth: vulnerability, collaboration, softer strength."
+  },
+  {
+    "type_id": 9,
+    "type_name": "Type 9 – The Peacemaker",
+    "tagline": "Harmony · Ease",
+    "description": "Accepting, steady, harmony-oriented. Growth: asserting preferences, prioritizing action."
+  }
+]

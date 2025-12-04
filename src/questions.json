@@ -1,0 +1,254 @@
+[
+  {
+    "item_id": 1,
+    "item_text": "I feel responsible for making things right and holding high standards.",
+    "type_id": 1,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 2,
+    "item_text": "I notice errors quickly and want to correct them.",
+    "type_id": 1,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 3,
+    "item_text": "I judge myself harshly when I fall short of what’s right.",
+    "type_id": 1,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 4,
+    "item_text": "I believe rules and principles keep life in order.",
+    "type_id": 1,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 5,
+    "item_text": "I sense what others need and move to support them.",
+    "type_id": 2,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 6,
+    "item_text": "It’s hard to ask for help because I focus on giving it.",
+    "type_id": 2,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 7,
+    "item_text": "I feel valued when I’m appreciated for my care.",
+    "type_id": 2,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 8,
+    "item_text": "I can neglect my own needs while taking care of others.",
+    "type_id": 2,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 9,
+    "item_text": "I’m goal-oriented and adapt to succeed in any setting.",
+    "type_id": 3,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 10,
+    "item_text": "Recognition and results motivate me strongly.",
+    "type_id": 3,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 11,
+    "item_text": "I manage my image to match what will succeed.",
+    "type_id": 3,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 12,
+    "item_text": "Slowing down feels uncomfortable when there’s work to win.",
+    "type_id": 3,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 13,
+    "item_text": "I experience emotions intensely and seek deep meaning.",
+    "type_id": 4,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 14,
+    "item_text": "I often feel different from others and long to be understood.",
+    "type_id": 4,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 15,
+    "item_text": "Authentic self-expression matters more than fitting in.",
+    "type_id": 4,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 16,
+    "item_text": "I can dwell on what’s missing or lost.",
+    "type_id": 4,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 17,
+    "item_text": "I need time alone to think and recharge.",
+    "type_id": 5,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 18,
+    "item_text": "I gather information before acting.",
+    "type_id": 5,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 19,
+    "item_text": "I protect my energy by limiting demands from others.",
+    "type_id": 5,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 20,
+    "item_text": "I feel safest when I understand how things work.",
+    "type_id": 5,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 21,
+    "item_text": "I scan for risks and prepare for worst-case scenarios.",
+    "type_id": 6,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 22,
+    "item_text": "I value trustworthy allies and commitments.",
+    "type_id": 6,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 23,
+    "item_text": "I second-guess myself and seek reassurance.",
+    "type_id": 6,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 24,
+    "item_text": "Authority can feel both reassuring and threatening.",
+    "type_id": 6,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 25,
+    "item_text": "I pursue new experiences and keep my options open.",
+    "type_id": 7,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 26,
+    "item_text": "I reframe negatives into possibilities.",
+    "type_id": 7,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 27,
+    "item_text": "I stay busy to avoid feeling limited or stuck.",
+    "type_id": 7,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 28,
+    "item_text": "I prefer plans that are flexible and fun.",
+    "type_id": 7,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 29,
+    "item_text": "I move directly, protect the vulnerable, and confront injustice.",
+    "type_id": 8,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 30,
+    "item_text": "I trust my gut and act decisively.",
+    "type_id": 8,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 31,
+    "item_text": "Being controlled by others is unacceptable.",
+    "type_id": 8,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 32,
+    "item_text": "I respect people who are strong and honest.",
+    "type_id": 8,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 33,
+    "item_text": "I avoid conflict and accommodate others to keep peace.",
+    "type_id": 9,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 34,
+    "item_text": "I go with the flow even when I have preferences.",
+    "type_id": 9,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 35,
+    "item_text": "I merge with others’ agendas and minimize my own needs.",
+    "type_id": 9,
+    "weight": 1,
+    "reverse_scored": false
+  },
+  {
+    "item_id": 36,
+    "item_text": "I’m steady, patient, and calming in tense situations.",
+    "type_id": 9,
+    "weight": 1,
+    "reverse_scored": false
+  }
+]
